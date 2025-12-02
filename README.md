@@ -63,18 +63,6 @@
 
 ---
 
-##  Model Visualization
-با استفاده از ONNX مدل export شده و در Netron قابل مشاهده است:
-```bash
-python export_onnx.py
-```
-خروجی:
-```
-transformer_model.onnx
-```
-
----
-
 ##  Installation
 ```bash
 pip install -r requirements.txt
