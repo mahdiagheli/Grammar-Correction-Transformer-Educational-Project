@@ -1,0 +1,466 @@
+
+----------------------------------------------------------------
+== epoch 2 / 200 ===
+
+== epoch 3 / 200 ===
+
+== epoch 4 / 200 ===
+
+== epoch 5 / 200 ===
+
+== epoch 6 / 200 ===
+✅ Model improved! Saved at epoch 6 (dev loss=5.5990)
+
+== epoch 7 / 200 ===
+✅ Model improved! Saved at epoch 7 (dev loss=5.5062)                                                                                    
+
+== epoch 8 / 200 ===
+✅ Model improved! Saved at epoch 8 (dev loss=5.4268)                                                                                    
+
+== epoch 9 / 200 ===
+✅ Model improved! Saved at epoch 9 (dev loss=5.3618)                                                                                    
+
+== epoch 10 / 200 ===
+✅ Model improved! Saved at epoch 10 (dev loss=5.2885)                                                                                   
+
+== epoch 11 / 200 ===
+✅ Model improved! Saved at epoch 11 (dev loss=5.2253)                                                                                   
+
+== epoch 12 / 200 ===
+✅ Model improved! Saved at epoch 12 (dev loss=5.1604)                                                                                   
+
+== epoch 13 / 200 ===
+✅ Model improved! Saved at epoch 13 (dev loss=5.1284)                                                                                   
+
+== epoch 14 / 200 ===
+✅ Model improved! Saved at epoch 14 (dev loss=5.0475)                                                                                   
+
+== epoch 15 / 200 ===
+✅ Model improved! Saved at epoch 15 (dev loss=4.9828)                                                                                   
+
+== epoch 16 / 200 ===
+✅ Model improved! Saved at epoch 16 (dev loss=4.9308)                                                                                   
+
+== epoch 17 / 200 ===
+✅ Model improved! Saved at epoch 17 (dev loss=4.8699)                                                                                   
+
+== epoch 18 / 200 ===
+✅ Model improved! Saved at epoch 18 (dev loss=4.8073)                                                                                   
+
+== epoch 19 / 200 ===
+✅ Model improved! Saved at epoch 19 (dev loss=4.7544)                                                                                   
+✅ Model improved! Saved at epoch 19 (dev loss=4.7544)
+
+== epoch 20 / 200 ===
+✅ Model improved! Saved at epoch 20 (dev loss=4.6839)
+✅ Model improved! Saved at epoch 20 (dev loss=4.6839)
+
+== epoch 21 / 200 ===
+== epoch 21 / 200 ===
+✅ Model improved! Saved at epoch 21 (dev loss=4.6226)
+✅ Model improved! Saved at epoch 21 (dev loss=4.6226)
+
+== epoch 22 / 200 ===
+✅ Model improved! Saved at epoch 22 (dev loss=4.5724)
+
+== epoch 23 / 200 ===
+✅ Model improved! Saved at epoch 23 (dev loss=4.5070)
+
+== epoch 24 / 200 ===
+✅ Model improved! Saved at epoch 24 (dev loss=4.4668)
+
+== epoch 25 / 200 ===
+✅ Model improved! Saved at epoch 25 (dev loss=4.4109)
+
+== epoch 26 / 200 ===
+✅ Model improved! Saved at epoch 26 (dev loss=4.3691)
+
+== epoch 27 / 200 ===
+✅ Model improved! Saved at epoch 27 (dev loss=4.3263)                                                                                   
+
+== epoch 28 / 200 ===
+✅ Model improved! Saved at epoch 28 (dev loss=4.2955)                                                                                   
+
+== epoch 29 / 200 ===
+✅ Model improved! Saved at epoch 29 (dev loss=4.2625)                                                                                   
+
+== epoch 30 / 200 ===
+✅ Model improved! Saved at epoch 30 (dev loss=4.2180)                                                                                   
+
+== epoch 31 / 200 ===
+✅ Model improved! Saved at epoch 31 (dev loss=4.1798)                                                                                   
+
+== epoch 32 / 200 ===
+✅ Model improved! Saved at epoch 32 (dev loss=4.1557)                                                                                   
+
+== epoch 33 / 200 ===
+✅ Model improved! Saved at epoch 33 (dev loss=4.1342)                                                                                   
+
+== epoch 34 / 200 ===
+✅ Model improved! Saved at epoch 34 (dev loss=4.0953)                                                                                   
+
+== epoch 35 / 200 ===
+✅ Model improved! Saved at epoch 35 (dev loss=4.0681)
+
+== epoch 36 / 200 ===
+✅ Model improved! Saved at epoch 36 (dev loss=4.0303)                                                                                   
+
+== epoch 37 / 200 ===
+✅ Model improved! Saved at epoch 37 (dev loss=4.0106)                                                                                   
+
+== epoch 38 / 200 ===
+✅ Model improved! Saved at epoch 38 (dev loss=3.9833)                                                                                   
+
+== epoch 39 / 200 ===
+✅ Model improved! Saved at epoch 39 (dev loss=3.9689)                                                                                   
+
+== epoch 40 / 200 ===
+✅ Model improved! Saved at epoch 40 (dev loss=3.9251)                                                                                   
+
+== epoch 41 / 200 ===
+✅ Model improved! Saved at epoch 41 (dev loss=3.9122)                                                                                   
+
+== epoch 42 / 200 ===
+✅ Model improved! Saved at epoch 42 (dev loss=3.8855)                                                                                   
+
+== epoch 43 / 200 ===
+✅ Model improved! Saved at epoch 43 (dev loss=3.8677)                                                                                   
+
+== epoch 44 / 200 ===
+✅ Model improved! Saved at epoch 44 (dev loss=3.8468)                                                                                   
+
+== epoch 45 / 200 ===
+✅ Model improved! Saved at epoch 45 (dev loss=3.8217)                                                                                   
+
+== epoch 46 / 200 ===
+✅ Model improved! Saved at epoch 46 (dev loss=3.7865)                                                                                   
+
+== epoch 47 / 200 ===
+✅ Model improved! Saved at epoch 47 (dev loss=3.7666)                                                                                   
+
+== epoch 48 / 200 ===
+✅ Model improved! Saved at epoch 48 (dev loss=3.7457)                                                                                   
+
+== epoch 49 / 200 ===
+✅ Model improved! Saved at epoch 49 (dev loss=3.7188)                                                                                   
+
+== epoch 50 / 200 ===
+✅ Model improved! Saved at epoch 50 (dev loss=3.7184)                                                                                   
+
+== epoch 51 / 200 ===
+✅ Model improved! Saved at epoch 51 (dev loss=3.6865)                                                                                   
+
+== epoch 52 / 200 ===
+✅ Model improved! Saved at epoch 52 (dev loss=3.6558)                                                                                   
+
+== epoch 53 / 200 ===
+                                                                                                                                         
+== epoch 54 / 200 ===
+✅ Model improved! Saved at epoch 54 (dev loss=3.6190)                                                                                   
+
+== epoch 55 / 200 ===
+✅ Model improved! Saved at epoch 55 (dev loss=3.5946)                                                                                   
+
+== epoch 56 / 200 ===
+✅ Model improved! Saved at epoch 56 (dev loss=3.5738)                                                                                   
+
+== epoch 57 / 200 ===
+✅ Model improved! Saved at epoch 57 (dev loss=3.5561)                                                                                   
+
+== epoch 58 / 200 ===
+✅ Model improved! Saved at epoch 58 (dev loss=3.5531)                                                                                   
+
+== epoch 59 / 200 ===
+✅ Model improved! Saved at epoch 59 (dev loss=3.5303)                                                                                   
+
+== epoch 60 / 200 ===
+✅ Model improved! Saved at epoch 60 (dev loss=3.5040)                                                                                   
+
+== epoch 61 / 200 ===
+✅ Model improved! Saved at epoch 61 (dev loss=3.4894)                                                                                   
+
+== epoch 62 / 200 ===
+✅ Model improved! Saved at epoch 62 (dev loss=3.4658)                                                                                   
+
+== epoch 63 / 200 ===
+✅ Model improved! Saved at epoch 63 (dev loss=3.4509)                                                                                   
+
+== epoch 64 / 200 ===
+✅ Model improved! Saved at epoch 64 (dev loss=3.4376)                                                                                   
+
+== epoch 65 / 200 ===
+✅ Model improved! Saved at epoch 65 (dev loss=3.4322)                                                                                   
+
+== epoch 66 / 200 ===
+✅ Model improved! Saved at epoch 66 (dev loss=3.4062)                                                                                   
+
+== epoch 67 / 200 ===
+✅ Model improved! Saved at epoch 67 (dev loss=3.3908)
+
+== epoch 68 / 200 ===
+                                                                                                                                         
+== epoch 69 / 200 ===
+✅ Model improved! Saved at epoch 69 (dev loss=3.3723)                                                                                   
+
+== epoch 70 / 200 ===
+✅ Model improved! Saved at epoch 70 (dev loss=3.3507)                                                                                   
+
+== epoch 71 / 200 ===
+                                                                                                                                         
+== epoch 72 / 200 ===
+✅ Model improved! Saved at epoch 72 (dev loss=3.3154)                                                                                   
+
+== epoch 73 / 200 ===
+✅ Model improved! Saved at epoch 73 (dev loss=3.2986)                                                                                   
+
+== epoch 74 / 200 ===
+✅ Model improved! Saved at epoch 74 (dev loss=3.2895)                                                                                   
+
+== epoch 75 / 200 ===
+                                                                                                                                         
+== epoch 76 / 200 ===
+✅ Model improved! Saved at epoch 76 (dev loss=3.2745)                                                                                   
+
+== epoch 77 / 200 ===
+✅ Model improved! Saved at epoch 77 (dev loss=3.2520)                                                                                   
+
+== epoch 78 / 200 ===
+✅ Model improved! Saved at epoch 78 (dev loss=3.2407)                                                                                   
+
+== epoch 79 / 200 ===
+                                                                                                                                         
+== epoch 80 / 200 ===
+✅ Model improved! Saved at epoch 80 (dev loss=3.2042)                                                                                   
+
+== epoch 81 / 200 ===
+✅ Model improved! Saved at epoch 81 (dev loss=3.1976)                                                                                   
+
+== epoch 82 / 200 ===
+                                                                                                                                         
+== epoch 83 / 200 ===
+✅ Model improved! Saved at epoch 83 (dev loss=3.1859)                                                                                   
+
+== epoch 84 / 200 ===
+✅ Model improved! Saved at epoch 84 (dev loss=3.1824)                                                                                   
+
+== epoch 85 / 200 ===
+                                                                                                                                         
+== epoch 86 / 200 ===
+✅ Model improved! Saved at epoch 86 (dev loss=3.1662)                                                                                   
+
+== epoch 87 / 200 ===
+✅ Model improved! Saved at epoch 87 (dev loss=3.1471)                                                                                   
+
+== epoch 88 / 200 ===
+✅ Model improved! Saved at epoch 88 (dev loss=3.1385)                                                                                   
+
+== epoch 89 / 200 ===
+✅ Model improved! Saved at epoch 89 (dev loss=3.1056)                                                                                   
+
+== epoch 90 / 200 ===
+✅ Model improved! Saved at epoch 90 (dev loss=3.1053)                                                                                   
+
+== epoch 91 / 200 ===
+✅ Model improved! Saved at epoch 91 (dev loss=3.0902)                                                                                   
+
+== epoch 92 / 200 ===
+                                                                                                                                         
+== epoch 93 / 200 ===
+✅ Model improved! Saved at epoch 93 (dev loss=3.0610)                                                                                   
+
+== epoch 94 / 200 ===
+                                                                                                                                         
+== epoch 95 / 200 ===
+✅ Model improved! Saved at epoch 95 (dev loss=3.0501)                                                                                   
+
+== epoch 96 / 200 ===
+✅ Model improved! Saved at epoch 96 (dev loss=3.0393)                                                                                   
+
+== epoch 97 / 200 ===
+                                                                                                                                         
+== epoch 98 / 200 ===
+✅ Model improved! Saved at epoch 98 (dev loss=3.0177)                                                                                   
+
+== epoch 99 / 200 ===
+✅ Model improved! Saved at epoch 99 (dev loss=3.0107)                                                                                   
+
+== epoch 100 / 200 ===
+✅ Model improved! Saved at epoch 100 (dev loss=2.9850)                                                                                  
+
+== epoch 101 / 200 ===
+                                                                                                                                         
+== epoch 102 / 200 ===
+                                                                                                                                         
+== epoch 103 / 200 ===
+✅ Model improved! Saved at epoch 103 (dev loss=2.9731)                                                                                  
+
+== epoch 104 / 200 ===
+✅ Model improved! Saved at epoch 104 (dev loss=2.9460)                                                                                  
+
+== epoch 105 / 200 ===
+✅ Model improved! Saved at epoch 105 (dev loss=2.9411)                                                                                  
+
+== epoch 106 / 200 ===
+✅ Model improved! Saved at epoch 106 (dev loss=2.9221)                                                                                  
+
+== epoch 107 / 200 ===
+✅ Model improved! Saved at epoch 107 (dev loss=2.9056)                                                                                  
+
+== epoch 108 / 200 ===
+✅ Model improved! Saved at epoch 108 (dev loss=2.8945)                                                                                  
+
+== epoch 109 / 200 ===
+                                                                                                                                         
+== epoch 110 / 200 ===
+✅ Model improved! Saved at epoch 110 (dev loss=2.8730)                                                                                  
+
+== epoch 111 / 200 ===
+                                                                                                                                         
+== epoch 112 / 200 ===
+                                                                                                                                         
+== epoch 113 / 200 ===
+✅ Model improved! Saved at epoch 113 (dev loss=2.8427)                                                                                  
+
+== epoch 114 / 200 ===
+                                                                                                                                         
+== epoch 115 / 200 ===
+✅ Model improved! Saved at epoch 115 (dev loss=2.8317)                                                                                  
+
+== epoch 116 / 200 ===
+                                                                                                                                         
+== epoch 117 / 200 ===
+✅ Model improved! Saved at epoch 117 (dev loss=2.8199)                                                                                  
+
+== epoch 118 / 200 ===
+                                                                                                                                         
+== epoch 119 / 200 ===
+✅ Model improved! Saved at epoch 119 (dev loss=2.8164)                                                                                  
+
+== epoch 120 / 200 ===
+✅ Model improved! Saved at epoch 120 (dev loss=2.7852)                                                                                  
+
+== epoch 121 / 200 ===
+✅ Model improved! Saved at epoch 121 (dev loss=2.7767)                                                                                  
+
+== epoch 122 / 200 ===
+✅ Model improved! Saved at epoch 122 (dev loss=2.7576)                                                                                  
+
+== epoch 123 / 200 ===
+                                                                                                                                         
+== epoch 124 / 200 ===
+✅ Model improved! Saved at epoch 124 (dev loss=2.7442)                                                                                  
+
+== epoch 125 / 200 ===
+                                                                                                                                         
+== epoch 126 / 200 ===
+✅ Model improved! Saved at epoch 126 (dev loss=2.7378)                                                                                  
+
+== epoch 127 / 200 ===
+                                                                                                                                         
+== epoch 128 / 200 ===
+✅ Model improved! Saved at epoch 128 (dev loss=2.7236)                                                                                  
+
+== epoch 129 / 200 ===
+✅ Model improved! Saved at epoch 129 (dev loss=2.7139)                                                                                  
+
+== epoch 130 / 200 ===
+✅ Model improved! Saved at epoch 130 (dev loss=2.7095)                                                                                  
+
+== epoch 131 / 200 ===
+                                                                                                                                         
+== epoch 132 / 200 ===
+                                                                                                                                         
+== epoch 133 / 200 ===
+✅ Model improved! Saved at epoch 133 (dev loss=2.7018)                                                                                  
+
+== epoch 134 / 200 ===
+✅ Model improved! Saved at epoch 134 (dev loss=2.6787)                                                                                  
+
+== epoch 135 / 200 ===
+                                                                                                                                         
+== epoch 136 / 200 ===
+                                                                                                                                         
+== epoch 137 / 200 ===
+                                                                                                                                         
+== epoch 138 / 200 ===
+✅ Model improved! Saved at epoch 138 (dev loss=2.6356)                                                                                  
+
+== epoch 139 / 200 ===
+                                                                                                                                         
+== epoch 140 / 200 ===
+✅ Model improved! Saved at epoch 140 (dev loss=2.6245)                                                                                  
+
+== epoch 141 / 200 ===
+                                                                                                                                         
+== epoch 142 / 200 ===
+                                                                                                                                         
+== epoch 143 / 200 ===
+✅ Model improved! Saved at epoch 143 (dev loss=2.5959)                                                                                  
+
+== epoch 144 / 200 ===
+                                                                                                                                         
+== epoch 145 / 200 ===
+                                                                                                                                         
+== epoch 146 / 200 ===
+✅ Model improved! Saved at epoch 146 (dev loss=2.5913)                                                                                  
+
+== epoch 147 / 200 ===
+✅ Model improved! Saved at epoch 147 (dev loss=2.5880)                                                                                  
+
+== epoch 148 / 200 ===
+                                                                                                                                         
+== epoch 149 / 200 ===
+✅ Model improved! Saved at epoch 149 (dev loss=2.5678)                                                                                  
+
+== epoch 150 / 200 ===
+✅ Model improved! Saved at epoch 150 (dev loss=2.5541)                                                                                  
+
+== epoch 151 / 200 ===
+                                                                                                                                         
+== epoch 152 / 200 ===
+                                                                                                                                         
+== epoch 153 / 200 ===
+                                                                                                                                         
+== epoch 154 / 200 ===
+✅ Model improved! Saved at epoch 154 (dev loss=2.5431)                                                                                  
+
+== epoch 155 / 200 ===
+                                                                                                                                         
+== epoch 156 / 200 ===
+                                                                                                                                         
+== epoch 157 / 200 ===
+                                                                                                                                         
+== epoch 158 / 200 ===
+✅ Model improved! Saved at epoch 158 (dev loss=2.5277)                                                                                  
+
+== epoch 159 / 200 ===
+                                                                                                                                         
+== epoch 160 / 200 ===
+✅ Model improved! Saved at epoch 160 (dev loss=2.5240)                                                                                  
+
+== epoch 161 / 200 ===
+                                                                                                                                         
+== epoch 162 / 200 ===
+✅ Model improved! Saved at epoch 162 (dev loss=2.5199)                                                                                  
+
+== epoch 163 / 200 ===
+                                                                                                                                         
+== epoch 164 / 200 ===
+✅ Model improved! Saved at epoch 164 (dev loss=2.5050)                                                                                  
+
+== epoch 165 / 200 ===
+                                                                                                                                         
+== epoch 166 / 200 ===
+                                                                                                                                         
+== epoch 167 / 200 ===
+                                                                                                                                         
+== epoch 168 / 200 ===
+                                                                                                                                         
+== epoch 169 / 200 ===
+                                                                                                                                         
+== epoch 170 / 200 ===
+early stopping triggered after 170 epochs                                                                                                
+
+== Final test loss: 2.2900
+-----------------------------------
+
