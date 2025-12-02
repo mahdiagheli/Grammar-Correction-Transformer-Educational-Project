@@ -9,8 +9,7 @@
 - پیاده‌سازی **Transformer Encoder–Decoder**
 - ساخت Maskهای ضروری (Padding + Causal)
 - طراحی **Training Loop حرفه‌ای** با Early Stopping و ReduceLROnPlateau
-- ذخیره مدل و Export به **ONNX** برای Visualize در Netron
-- ساخت یک **ماژول Inference واقعی**
+- ذخیره مدل 
 می‌باشد.
 
 پروژه به دلیل محدودیت سخت‌افزاری (CPU-only) نیمه‌تمام مانده .
